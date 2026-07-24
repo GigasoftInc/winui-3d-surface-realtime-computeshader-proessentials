@@ -1,0 +1,15 @@
+<Window
+    x:Class="RealtimeSurface3DWinUI.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:pe="using:Gigasoft.ProEssentials"
+    Title="ProEssentials - 3D Realtime Surface ComputeShader CircularBuffer">
+
+    <!-- WinUI note: unlike WPF, Window here is not a Control - it has no Height/Width/MinWidth,
+         no Loaded event, no Background and no Closing. Size is set in code (see SizeAndCenterWindow),
+         Closing becomes Closed, and the chart is initialized from the CHART's Loaded event. -->
+    <Grid UseLayoutRounding="True">
+        <pe:Pe3doWinUI x:Name="Pe3do1" />
+    </Grid>
+
+</Window>
