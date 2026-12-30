@@ -234,6 +234,7 @@ WinUI deploys differently than WPF and WinForms:
 
 ## Related Examples
 
+- [React real-time 3D surface](https://github.com/GigasoftInc/react-realtime-3d-surface-spectrogram-webgpu-proessentials), the same flight live in the browser, with waves and sound
 - [WinUI Quickstart](https://github.com/GigasoftInc/winui-chart-quickstart-proessentials)
 - [GigaPrime2D WinUI — 100 Million Points](https://github.com/GigasoftInc/winui-chart-fast-100m-points-proessentials)
 - [3D Surface Height Map — WinUI](https://github.com/GigasoftInc/winui-chart-3d-surface-proessentials)
